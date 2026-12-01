@@ -1,12 +1,12 @@
 {
-  "target_date": "2026-12-01",
-  "target_label": "Tue 12/1/26",
-  "checked_at": "2026-11-30T11:13-05:00",
+  "target_date": "2026-12-02",
+  "target_label": "Wed 12/2/26",
+  "checked_at": "2026-12-01T13:10-05:00",
   "status": "pending",
   "tickers": [],
   "source_errors": [
-    "youtube: no reel titled for Tuesday 12/1 among the newest 8 posts",
-    "tiktok: no reel titled for Tuesday 12/1 among the newest 8 posts"
+    "youtube: no reel titled for Wednesday 12/2 among the newest 8 posts",
+    "tiktok: no reel titled for Wednesday 12/2 among the newest 8 posts"
   ],
-  "reason": "Reel not found yet: youtube: no reel titled for Tuesday 12/1 among the newest 8 posts; tiktok: no reel titled for Tuesday 12/1 among the newest 8 posts"
+  "reason": "Reel not found yet: youtube: no reel titled for Wednesday 12/2 among the newest 8 posts; tiktok: no reel titled for Wednesday 12/2 among the newest 8 posts"
 }
