@@ -1,0 +1,12 @@
+{
+  "target_date": "2026-12-03",
+  "target_label": "Thu 12/3/26",
+  "checked_at": "2026-12-02T18:21-05:00",
+  "status": "pending",
+  "tickers": [],
+  "source_errors": [
+    "youtube: no reel titled for Thursday 12/3 among the newest 8 posts",
+    "tiktok: no reel titled for Thursday 12/3 among the newest 8 posts"
+  ],
+  "reason": "Reel not found yet: youtube: no reel titled for Thursday 12/3 among the newest 8 posts; tiktok: no reel titled for Thursday 12/3 among the newest 8 posts"
+}
